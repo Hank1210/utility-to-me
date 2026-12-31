@@ -1,0 +1,12 @@
+.build/
+build
+build.noindex/
+*.zip
+*.sha256
+.swiftpm/
+DerivedData/
+.vscode/
+.DS_Store
+# Interne Arbeitsunterlagen
+CLAUDE.md
+ARCHITECTURE.md
