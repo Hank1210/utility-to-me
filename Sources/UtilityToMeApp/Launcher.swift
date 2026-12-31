@@ -1,10 +1,6 @@
 import AppKit
 import UtilityCore
 
-func loc(_ de: String, _ en: String) -> String {
-    Locale.preferredLanguages.first?.hasPrefix("de") == true ? de : en
-}
-
 /// Sucht die Kopien eines Werkzeugs und startet die passende.
 @MainActor
 enum Launcher {

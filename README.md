@@ -23,7 +23,8 @@ Every tool is also available on its own. The included copies are the unchanged r
   your Applications folder. In Settings you can choose to always open the included tools.
 - **Shared settings.** An included tool and the same tool installed separately use the same settings.
 - **Keyboard:** ⌘1 to ⌘4 open the tools.
-- **Languages:** English and German, following the language of your Mac.
+- **Languages:** English and German. The app follows the language of your Mac, or you choose one in Settings (⌘,). Each
+  tool has its own language setting.
 
 ## Installation
 
