@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0 – 2026-12-31
+
+- First regular release. The Finder services of Pic to me and Conv to me also work if you install only Utility to me.
+- Includes Paper to me 1.1.0: Claude is used only if you choose it; "Local" is the default if your Mac supports it.
+- Includes Pic to me 1.2.2: the start view shows the app icon and the tagline.
+
 ## 0.1.1 – 2026-12-31 (pre-release)
 
 - Security: includes Paper to me 1.0.1. The version included before could leave your Anthropic API key and the pages sent
