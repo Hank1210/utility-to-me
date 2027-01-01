@@ -10,10 +10,10 @@ A native macOS app that brings the to-me tools together. Open it, choose a tool,
 
 | Tool | What it does | Included version |
 |---|---|---|
-| [Paper to me](https://github.com/Hank1210/paper-to-me) | Scan paper and file it as PDF | 1.1.1 |
-| [PDF to me](https://github.com/Hank1210/pdf-to-me) | Edit, arrange and merge PDFs | 1.5.2 |
-| [Pic to me](https://github.com/Hank1210/pic-to-me) | Crop, resize and rename images | 1.2.3 |
-| [Conv to me](https://github.com/Hank1210/conv-to-me) | Convert files to other formats | 1.1.2 |
+| [Paper to me](https://github.com/Hank1210/paper-to-me) | Scan paper and file it as PDF | 1.2.0 |
+| [PDF to me](https://github.com/Hank1210/pdf-to-me) | Edit, arrange and merge PDFs | 1.6.0 |
+| [Pic to me](https://github.com/Hank1210/pic-to-me) | Crop, resize and rename images | 1.3.0 |
+| [Conv to me](https://github.com/Hank1210/conv-to-me) | Convert files to other formats | 1.2.0 |
 
 Every tool is also available on its own. The included copies are the unchanged releases from the tools' GitHub pages.
 

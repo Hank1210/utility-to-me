@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 – 2027-01-01
+
+- New menu "to-me Family" in all four tools: switch to another tool or back to Utility to me from the menu bar.
+- Includes Paper to me 1.2.0, PDF to me 1.6.0, Pic to me 1.3.0 and Conv to me 1.2.0.
+
 ## 1.0.1 – 2027-01-01
 
 - Includes Paper to me 1.1.1, PDF to me 1.5.2, Pic to me 1.2.3 and Conv to me 1.1.2. All four now use the same window
