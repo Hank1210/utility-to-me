@@ -11,11 +11,11 @@ Requirements: a Mac with Apple silicon and macOS 14 or later.
 
 1. From the same [GitHub release](https://github.com/Hank1210/utility-to-me/releases), download the zip file
    `Utility-to-me-<version>-Community-macOS.zip` and the `.sha256` file with the same name.
-2. Open Terminal, go to the download folder and check the archive, for example for 1.0.0:
+2. Open Terminal, go to the download folder and check the archive, for example for 1.0.1:
 
    ```sh
    cd ~/Downloads
-   shasum -a 256 -c Utility-to-me-1.0.0-Community-macOS.zip.sha256
+   shasum -a 256 -c Utility-to-me-1.0.1-Community-macOS.zip.sha256
    ```
 
 3. Terminal must report `OK`. Do not install the app if the check fails.

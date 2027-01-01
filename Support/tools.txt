@@ -1,5 +1,5 @@
 # Enthaltene Werkzeuge: Repo | Tag | ZIP | SHA-256 | App | Bundle-ID
-pdf-to-me|v1.5.1|PDF-to-me-1.5.1-Community-macOS.zip|7f849712428da991f205b6f6855a01c63bf92df8bfbc4228f7f45f3fb729ee25|PDF to me.app|io.github.pdftome.app
-paper-to-me|v1.1.0|Paper-to-me-1.1.0-Community-macOS.zip|8d605078e0c1fa59d9d35fb11505df0265587e426451bab1e738124576e07749|Paper to me.app|io.github.papertome.app
-pic-to-me|v1.2.2|Pic-to-me-1.2.2-Community-macOS.zip|673807bbeae242b640bc434cd4f47cce4e2f36d082d48060263691c169bbc5f1|Pic to me.app|io.github.pictome.app
-conv-to-me|v1.1.1|Conv-to-me-1.1.1-Community-macOS.zip|f3aa7db039652ac2ee7ced001900f17dfea039b642960bd135f0415e1a804a13|Conv to me.app|io.github.convtome.app
+pdf-to-me|v1.5.2|PDF-to-me-1.5.2-Community-macOS.zip|e8454901961ba8364f3d1226e90bc4ca341ab87786a44e9709de4bb7fcfe0051|PDF to me.app|io.github.pdftome.app
+paper-to-me|v1.1.1|Paper-to-me-1.1.1-Community-macOS.zip|3cd2c3af6fa32b082666fe2b8e1921249eef3786e5702c1f5d3c9c1d76246b5b|Paper to me.app|io.github.papertome.app
+pic-to-me|v1.2.3|Pic-to-me-1.2.3-Community-macOS.zip|7f08babf3e317b756007d2f836bd33838ad076b196a3efa14fd1480985b6b785|Pic to me.app|io.github.pictome.app
+conv-to-me|v1.1.2|Conv-to-me-1.1.2-Community-macOS.zip|6efb846ef3572c3da44b9bf7b665e9e948dfc73a4bcaeb0fdadd264d66c55e0e|Conv to me.app|io.github.convtome.app

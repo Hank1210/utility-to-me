@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1 – 2027-01-01
+
+- Includes Paper to me 1.1.1, PDF to me 1.5.2, Pic to me 1.2.3 and Conv to me 1.1.2. All four now use the same window
+  framework.
+- Pic to me: the sidebar and the inspector are no longer cut off when you make the window smaller.
+- Pic to me and Conv to me: the floating bar is opaque and easier to see.
+- Paper to me: the start view looks like in the other tools.
+
 ## 1.0.0 – 2026-12-31
 
 - First regular release. The Finder services of Pic to me and Conv to me also work if you install only Utility to me.
