@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 – 2027-01-02
+
+- New tool: MD to me 1.0.0 turns files into Markdown and Markdown into Word. ⌘5 opens it.
+- The start window shows three tools per row.
+- The download is about 130 MB larger, because MD to me brings its own converters.
+- The "to-me Family" menu of the other tools shows MD to me only after their next update.
+
 ## 1.1.0 – 2027-01-01
 
 - New menu "to-me Family" in all four tools: switch to another tool or back to Utility to me from the menu bar.

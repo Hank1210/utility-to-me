@@ -20,5 +20,8 @@ public struct Tool: Identifiable, Sendable {
         Tool(id: "io.github.convtome.app", name: "Conv to me",
              summaryDE: "Dateien in andere Formate umwandeln",
              summaryEN: "Convert files to other formats"),
+        Tool(id: "io.github.mdtome.app", name: "MD to me",
+             summaryDE: "Dateien in Markdown umwandeln, Markdown in Word",
+             summaryEN: "Turn files into Markdown and Markdown into Word"),
     ]
 }

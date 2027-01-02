@@ -34,15 +34,17 @@ struct StartView: View {
 struct StartContent: View {
     let copies: [String: ToolCopy]
     let open: (Tool) -> Void
+    private let columns = 3
 
     var body: some View {
         VStack(spacing: 28) {
             Text(loc("Was möchten Sie tun?", "What would you like to do?")).font(.title2.weight(.semibold))
-            // Grid statt LazyVGrid: Dort finden Bedienhilfen wie VoiceOver die Knöpfe nicht zuverlässig.
-            Grid(horizontalSpacing: 20, verticalSpacing: 12) {
-                ForEach(Array(stride(from: 0, to: Tool.all.count, by: 2)), id: \.self) { row in
-                    GridRow {
-                        ForEach(row..<min(row + 2, Tool.all.count), id: \.self) { index in
+            // Feste Zeilen statt LazyVGrid: Dort finden Bedienhilfen wie VoiceOver die Knöpfe nicht zuverlässig.
+            // Eine unvollständige letzte Zeile steht mittig.
+            VStack(spacing: 12) {
+                ForEach(Array(stride(from: 0, to: Tool.all.count, by: columns)), id: \.self) { row in
+                    HStack(spacing: 20) {
+                        ForEach(row..<min(row + columns, Tool.all.count), id: \.self) { index in
                             let tool = Tool.all[index]
                             ToolButton(tool: tool, copy: copies[tool.id]) { open(tool) }
                                 .keyboardShortcut(KeyEquivalent(Character("\(index + 1)")), modifiers: .command)
